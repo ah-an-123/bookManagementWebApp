@@ -1,4 +1,4 @@
-# Project Name
+# Book Management Web App
 
 This is a book management system. I made this one in MERN Stack. This project is best practice of CRUD operations.
 
@@ -59,4 +59,4 @@ bookManagementWebApp
 
 Ahsan Ayaz
 
-GitHub: [https://github.com/your-username](https://github.com/ah-an-123)
+GitHub: [https://github.com/ah-an-123](https://github.com/ah-an-123)
